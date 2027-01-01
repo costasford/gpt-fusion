@@ -25,6 +25,17 @@
       .demo-card:hover {
         transform: translateY(-2px);
       }
+      /* The typography plugin prints literal backticks around inline code. */
+      .prose :where(code):not(:where(pre *))::before,
+      .prose :where(code):not(:where(pre *))::after {
+        content: none;
+      }
+      .prose :where(code):not(:where(pre *)) {
+        background: rgba(127, 127, 127, 0.18);
+        padding: 0.1em 0.35em;
+        border-radius: 0.3em;
+        font-weight: 500;
+      }
       .feature-icon {
         background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
       }

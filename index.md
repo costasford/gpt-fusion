@@ -21,9 +21,12 @@ description: A small Python library and command-line tool. An SSRF-guarded, size
     </div>
 
     <div class="flex flex-wrap items-center justify-center gap-3">
-      <code class="bg-gray-900 text-green-400 px-5 py-2.5 rounded-lg font-mono text-sm">pip install gpt-fusion</code>
+      <code class="bg-gray-900 text-green-400 px-5 py-2.5 rounded-lg font-mono text-sm">pip install git+https://github.com/costasford/gpt-fusion</code>
       <a href="https://github.com/costasford/gpt-fusion" class="border border-gray-300 dark:border-gray-600 px-5 py-2.5 rounded-lg font-medium hover:bg-gray-50 dark:hover:bg-gray-800 transition">View on GitHub</a>
     </div>
+    <p class="text-sm text-gray-500 dark:text-gray-400 mt-4">
+      Version 1.0 is not on PyPI yet, so <code>pip install gpt-fusion</code> still gives 0.4. Install from GitHub for now.
+    </p>
   </div>
 </section>
 
@@ -43,8 +46,8 @@ Functions Defined
 Compound Data Types
 ...
 
-$ gpt-fusion fetch http://169.254.169.254/latest/meta-data/
-gpt-fusion: error: Refusing to fetch from '169.254.169.254': it resolves to 169.254.169.254, a link-local address
+$ gpt-fusion fetch http://localhost:8080/admin
+gpt-fusion: error: Refusing to fetch from 'localhost': it resolves to ::1, a loopback address
 ```
 
 The API key is read from `OPENAI_API_KEY`. For a local model, point it at the server instead and no key is needed:
