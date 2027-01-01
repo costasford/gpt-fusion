@@ -12,7 +12,7 @@ Link to any related issues using `closes #issue`.
 
 ## Checklist
 - [ ] PR title follows `feat:`, `fix:`, or `docs:` convention
-- [ ] `pre-commit` ran successfully
+- [ ] `black` and `flake8` are clean
 - [ ] `pytest` passed
 - [ ] Documentation updated if needed
 

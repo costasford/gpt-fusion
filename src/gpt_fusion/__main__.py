@@ -1,6 +1,8 @@
-"""Entry point for running gpt_fusion.starter_kits as a module or console script."""
+"""Run the command line with ``python -m gpt_fusion``."""
 
-from gpt_fusion.starter_kits import _main as main
+import sys
+
+from .cli import main
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

@@ -46,13 +46,18 @@ jobs:
         with:
           name: python-package-distributions
           path: dist/
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tests
       - name: Install the built wheel into a clean venv and test it
         run: |
           python -m venv wheel-venv
           wheel-venv/bin/pip install --upgrade pip
-          wheel-venv/bin/pip install dist/*.whl
-          wheel-venv/bin/pip install -r requirements-dev.txt
-          wheel-venv/bin/pytest tests -q --no-cov
+          wheel-venv/bin/pip install dist/*.whl pytest
+          mkdir wheel-test && cp -r tests wheel-test/tests && cd wheel-test
+          ../wheel-venv/bin/python -c "import gpt_fusion, sys; sys.exit('site-packages' not in gpt_fusion.__file__)"
+          ../wheel-venv/bin/gpt-fusion --version
+          ../wheel-venv/bin/pytest tests -q
 
   publish:
     needs: [build, test-wheel]

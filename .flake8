@@ -1,3 +1,7 @@
 [flake8]
 max-line-length = 88
 extend-ignore = E203
+# Test files hold HTML fixtures and descriptive test names.
+per-file-ignores =
+    tests/*: E501
+exclude = .venv, build, dist, _site, vendor

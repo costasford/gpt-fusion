@@ -1,6 +1,6 @@
 theme: jekyll-theme-cayman
-title: GPT Fusion
-description: Practical demos of human-AI collaboration
+title: gpt-fusion
+description: Fetch web pages safely and ask an LLM about them.
 url: "https://costasford.com"
 baseurl: "/gpt-fusion"
 plugins:
@@ -8,4 +8,18 @@ plugins:
   - jekyll-sitemap
 github:
   is_project_page: false
-
+# Only the site's own files are published; the Python project is not.
+exclude:
+  - src
+  - tests
+  - .venv
+  - build
+  - dist
+  - pyproject.toml
+  - requirements-dev.txt
+  - README.md
+  - CHANGELOG.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor

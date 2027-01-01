@@ -25,8 +25,8 @@ body:
     id: environment
     attributes:
       label: Environment
-      description: OS, Python, Node versions
-      placeholder: e.g. Ubuntu 22.04, Python 3.11, Node 20
+      description: OS, Python and gpt-fusion versions
+      placeholder: e.g. Ubuntu 22.04, Python 3.11, gpt-fusion 1.0.0
   - type: textarea
     id: extra
     attributes:
