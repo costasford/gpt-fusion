@@ -20,7 +20,7 @@ GPT Fusion is a comprehensive Python library designed to streamline AI-assisted 
 [![Tests](https://img.shields.io/badge/tests-135%20passed-brightgreen.svg)](https://github.com/costasford/gpt-fusion/actions)
 [![Coverage](https://img.shields.io/badge/coverage-92%25-brightgreen.svg)](https://github.com/costasford/gpt-fusion)
 
-📦 **[Install from PyPI](https://pypi.org/project/gpt-fusion/)** • 🌐 **[Live Documentation](https://costasford.github.io/gpt-fusion/)** • 🎮 **[Try Interactive Demos](https://costasford.github.io/gpt-fusion/#interactive-demos)**
+📦 **[Install from PyPI](https://pypi.org/project/gpt-fusion/)** • 🌐 **[Live Documentation](https://costasford.com/gpt-fusion/)** • 🎮 **[Try Interactive Demos](https://costasford.com/gpt-fusion/#interactive-demos)**
 
 ## 🚀 Quick Start
 
@@ -345,7 +345,7 @@ data = gpt_fusion.load_numbers_from_csv('data.csv', use_streaming=True)
 
 **🔍 Still having issues?**
 - 📞 [GitHub Issues](https://github.com/costasford/gpt-fusion/issues)
-- 📚 [Documentation](https://costasford.github.io/gpt-fusion/)
+- 📚 [Documentation](https://costasford.com/gpt-fusion/)
 
 ## 🤝 Contributing
 

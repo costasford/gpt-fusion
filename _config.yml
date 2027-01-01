@@ -1,7 +1,7 @@
 theme: jekyll-theme-cayman
 title: GPT Fusion
 description: Practical demos of human-AI collaboration
-url: "https://costasford.github.io"
+url: "https://costasford.com"
 baseurl: "/gpt-fusion"
 plugins:
   - jekyll-seo-tag

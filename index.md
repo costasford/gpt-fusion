@@ -241,7 +241,7 @@ print(f"Median: {med}")</code></pre>
           <div class="flex items-center"><span class="text-green-500 mr-2">✓</span> Hardened CSP, no inline scripts</div>
         </div>
         <div class="flex gap-2">
-          <a href="https://costasford.github.io/gpt-fusion/auth-ui-kit/enhanced-index.html" class="flex-1 bg-blue-600 text-white text-center py-2 rounded-lg hover:bg-blue-700 transition">Try it Live</a>
+          <a href="https://costasford.com/gpt-fusion/auth-ui-kit/enhanced-index.html" class="flex-1 bg-blue-600 text-white text-center py-2 rounded-lg hover:bg-blue-700 transition">Try it Live</a>
           <a href="https://github.com/costasford/gpt-fusion/tree/main/auth-ui-kit" class="flex-1 bg-gray-600 text-white text-center py-2 rounded-lg hover:bg-gray-700 transition">Source</a>
         </div>
       </div>

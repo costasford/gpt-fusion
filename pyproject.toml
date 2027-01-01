@@ -59,9 +59,9 @@ all = [
 ]
 
 [project.urls]
-Homepage = "https://costasford.github.io/gpt-fusion/"
+Homepage = "https://costasford.com/gpt-fusion/"
 Repository = "https://github.com/costasford/gpt-fusion"
-Documentation = "https://costasford.github.io/gpt-fusion/"
+Documentation = "https://costasford.com/gpt-fusion/"
 Issues = "https://github.com/costasford/gpt-fusion/issues"
 Changelog = "https://github.com/costasford/gpt-fusion/releases"
 
