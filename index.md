@@ -21,12 +21,9 @@ description: A small Python library and command-line tool. An SSRF-guarded, size
     </div>
 
     <div class="flex flex-wrap items-center justify-center gap-3">
-      <code class="bg-gray-900 text-green-400 px-5 py-2.5 rounded-lg font-mono text-sm">pip install git+https://github.com/costasford/gpt-fusion</code>
+      <code class="bg-gray-900 text-green-400 px-5 py-2.5 rounded-lg font-mono text-sm">pip install gpt-fusion</code>
       <a href="https://github.com/costasford/gpt-fusion" class="border border-gray-300 dark:border-gray-600 px-5 py-2.5 rounded-lg font-medium hover:bg-gray-50 dark:hover:bg-gray-800 transition">View on GitHub</a>
     </div>
-    <p class="text-sm text-gray-500 dark:text-gray-400 mt-4">
-      Version 1.0 is not on PyPI yet, so <code>pip install gpt-fusion</code> still gives 0.4. Install from GitHub for now.
-    </p>
   </div>
 </section>
 

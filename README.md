@@ -22,10 +22,8 @@ It does two things:
 ## Install
 
 ```bash
-pip install git+https://github.com/costasford/gpt-fusion
+pip install gpt-fusion
 ```
-
-Version 1.0 is not on PyPI yet: `pip install gpt-fusion` still installs 0.4, which is a different package in all but name. Install from GitHub until 1.0 is released.
 
 Requires Python 3.10 or later. Installs `requests`, `urllib3` 2 and `beautifulsoup4`.
 
